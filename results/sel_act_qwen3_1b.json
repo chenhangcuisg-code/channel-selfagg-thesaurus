@@ -1,0 +1,83 @@
+{
+ "model": "qwen3_1b",
+ "tokenizer": "/leonardo_scratch/large/userexternal/jbi00000/hf_cache/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "mode": "top1_by_activation",
+ "n_dataset_tokens": 34324,
+ "n_distinct_dataset": 4164,
+ "n_channels": 229376,
+ "n_skipped_den0": 1007,
+ "definition": "per-channel top-1 激活 token (激活值最大, neuron_analysis rank-1): sel = full_stats[ch][form] / dataset_total[form]; clamp<=1",
+ "noise_diag": {
+  "n_num1": 134038,
+  "frac_num1": 0.5869,
+  "mean_num_ge2": 0.2676,
+  "n_num_ge2": 94331,
+  "note": "frac_num1 高 = top-1激活token 多为 one-off 稀有词, mean_all 被其 sel=1/小den 抬高; mean_num_ge2 为剔除 one-off 后的去噪均值"
+ },
+ "cross_module": {
+  "mean_all": 0.3407,
+  "max_all": 1.0,
+  "best_module": "V",
+  "best_module_mean": 0.401,
+  "per_module_mean": {
+   "K": 0.3703,
+   "O": 0.2258,
+   "Q": 0.3214,
+   "V": 0.401,
+   "layer_output": 0.3852
+  },
+  "per_module_max": {
+   "K": 1.0,
+   "O": 1.0,
+   "Q": 1.0,
+   "V": 1.0,
+   "layer_output": 1.0
+  },
+  "per_module_argmax": {
+   "K": [
+    1.0,
+    "ance",
+    1,
+    1
+   ],
+   "O": [
+    1.0,
+    "laptop",
+    2,
+    2
+   ],
+   "Q": [
+    1.0,
+    "Tech",
+    1,
+    1
+   ],
+   "V": [
+    1.0,
+    "newspaper",
+    1,
+    1
+   ],
+   "layer_output": [
+    1.0,
+    "elo",
+    1,
+    1
+   ]
+  }
+ },
+ "strongest_channel": {
+  "sel": 1.0,
+  "module": "K",
+  "token": "ance",
+  "num": 1,
+  "den": 1
+ },
+ "strongest_locked": {
+  "num": 400,
+  "module": "K",
+  "token": "<think>",
+  "den": 400,
+  "note": "sel=1.0 且 num 最大: top-1激活 token 是高频词且 channel 每次都锁定它 = 真专一证据"
+ }
+}

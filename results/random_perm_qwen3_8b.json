@@ -1,0 +1,389 @@
+{
+ "model": "qwen3_8b",
+ "ctx": true,
+ "kmax": 50,
+ "ks": [
+  3,
+  5,
+  10,
+  20,
+  30,
+  50
+ ],
+ "n_per_k": 2000,
+ "seed": 0,
+ "pool_distinct": 3635,
+ "n_channels": 461615,
+ "perm": {
+  "wordnet": {
+   "3": {
+    "frac_merged_mean": 0.013,
+    "avg_multi_size_mean": 0.031,
+    "n_multi_groups_mean": 0.0155,
+    "frac_merged_grouponly": 0.8387,
+    "avg_multi_size_grouponly": 2.0,
+    "n_multi_groups_grouponly": 1.0,
+    "n_with_group": 31,
+    "n_total": 2000,
+    "max_group_size_int": 2,
+    "max_n_multi_groups": 1
+   },
+   "5": {
+    "frac_merged_mean": 0.0318,
+    "avg_multi_size_mean": 0.1035,
+    "n_multi_groups_mean": 0.05,
+    "frac_merged_grouponly": 0.6358,
+    "avg_multi_size_grouponly": 2.07,
+    "n_multi_groups_grouponly": 1.0,
+    "n_with_group": 100,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 1
+   },
+   "10": {
+    "frac_merged_mean": 0.0764,
+    "avg_multi_size_mean": 0.4333,
+    "n_multi_groups_mean": 0.2025,
+    "frac_merged_grouponly": 0.3879,
+    "avg_multi_size_grouponly": 2.1992,
+    "n_multi_groups_grouponly": 1.0279,
+    "n_with_group": 394,
+    "n_total": 2000,
+    "max_group_size_int": 6,
+    "max_n_multi_groups": 2
+   },
+   "20": {
+    "frac_merged_mean": 0.1655,
+    "avg_multi_size_mean": 1.4828,
+    "n_multi_groups_mean": 0.766,
+    "frac_merged_grouponly": 0.2817,
+    "avg_multi_size_grouponly": 2.5239,
+    "n_multi_groups_grouponly": 1.3038,
+    "n_with_group": 1175,
+    "n_total": 2000,
+    "max_group_size_int": 9,
+    "max_n_multi_groups": 4
+   },
+   "30": {
+    "frac_merged_mean": 0.2299,
+    "avg_multi_size_mean": 2.4863,
+    "n_multi_groups_mean": 1.3835,
+    "frac_merged_grouponly": 0.2741,
+    "avg_multi_size_grouponly": 2.9652,
+    "n_multi_groups_grouponly": 1.65,
+    "n_with_group": 1677,
+    "n_total": 2000,
+    "max_group_size_int": 13,
+    "max_n_multi_groups": 5
+   },
+   "50": {
+    "frac_merged_mean": 0.3324,
+    "avg_multi_size_mean": 4.1147,
+    "n_multi_groups_mean": 2.556,
+    "frac_merged_grouponly": 0.3345,
+    "avg_multi_size_grouponly": 4.1417,
+    "n_multi_groups_grouponly": 2.5727,
+    "n_with_group": 1987,
+    "n_total": 2000,
+    "max_group_size_int": 22,
+    "max_n_multi_groups": 7
+   }
+  },
+  "super": {
+   "3": {
+    "frac_merged_mean": 0.0292,
+    "avg_multi_size_mean": 0.071,
+    "n_multi_groups_mean": 0.035,
+    "frac_merged_grouponly": 0.8333,
+    "avg_multi_size_grouponly": 2.0286,
+    "n_multi_groups_grouponly": 1.0,
+    "n_with_group": 70,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 1
+   },
+   "5": {
+    "frac_merged_mean": 0.0762,
+    "avg_multi_size_mean": 0.242,
+    "n_multi_groups_mean": 0.123,
+    "frac_merged_grouponly": 0.6408,
+    "avg_multi_size_grouponly": 2.0336,
+    "n_multi_groups_grouponly": 1.0336,
+    "n_with_group": 238,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 2
+   },
+   "10": {
+    "frac_merged_mean": 0.1892,
+    "avg_multi_size_mean": 0.9379,
+    "n_multi_groups_mean": 0.52,
+    "frac_merged_grouponly": 0.427,
+    "avg_multi_size_grouponly": 2.1172,
+    "n_multi_groups_grouponly": 1.1738,
+    "n_with_group": 886,
+    "n_total": 2000,
+    "max_group_size_int": 5,
+    "max_n_multi_groups": 3
+   },
+   "20": {
+    "frac_merged_mean": 0.3628,
+    "avg_multi_size_mean": 2.0401,
+    "n_multi_groups_mean": 1.838,
+    "frac_merged_grouponly": 0.4006,
+    "avg_multi_size_grouponly": 2.253,
+    "n_multi_groups_grouponly": 2.0298,
+    "n_with_group": 1811,
+    "n_total": 2000,
+    "max_group_size_int": 6,
+    "max_n_multi_groups": 6
+   },
+   "30": {
+    "frac_merged_mean": 0.49,
+    "avg_multi_size_mean": 2.379,
+    "n_multi_groups_mean": 3.466,
+    "frac_merged_grouponly": 0.4935,
+    "avg_multi_size_grouponly": 2.3958,
+    "n_multi_groups_grouponly": 3.4904,
+    "n_with_group": 1986,
+    "n_total": 2000,
+    "max_group_size_int": 7,
+    "max_n_multi_groups": 8
+   },
+   "50": {
+    "frac_merged_mean": 0.6461,
+    "avg_multi_size_mean": 2.6905,
+    "n_multi_groups_mean": 6.689,
+    "frac_merged_grouponly": 0.6461,
+    "avg_multi_size_grouponly": 2.6905,
+    "n_multi_groups_grouponly": 6.689,
+    "n_with_group": 2000,
+    "n_total": 2000,
+    "max_group_size_int": 10,
+    "max_n_multi_groups": 12
+   }
+  },
+  "enc0.4": {
+   "3": {
+    "frac_merged_mean": 0.0165,
+    "avg_multi_size_mean": 0.041,
+    "n_multi_groups_mean": 0.02,
+    "frac_merged_grouponly": 0.825,
+    "avg_multi_size_grouponly": 2.05,
+    "n_multi_groups_grouponly": 1.0,
+    "n_with_group": 40,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 1
+   },
+   "5": {
+    "frac_merged_mean": 0.0482,
+    "avg_multi_size_mean": 0.1565,
+    "n_multi_groups_mean": 0.077,
+    "frac_merged_grouponly": 0.6344,
+    "avg_multi_size_grouponly": 2.0592,
+    "n_multi_groups_grouponly": 1.0132,
+    "n_with_group": 152,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 2
+   },
+   "10": {
+    "frac_merged_mean": 0.1327,
+    "avg_multi_size_mean": 0.7003,
+    "n_multi_groups_mean": 0.341,
+    "frac_merged_grouponly": 0.4206,
+    "avg_multi_size_grouponly": 2.2195,
+    "n_multi_groups_grouponly": 1.0808,
+    "n_with_group": 631,
+    "n_total": 2000,
+    "max_group_size_int": 5,
+    "max_n_multi_groups": 2
+   },
+   "20": {
+    "frac_merged_mean": 0.269,
+    "avg_multi_size_mean": 2.0959,
+    "n_multi_groups_mean": 1.161,
+    "frac_merged_grouponly": 0.3449,
+    "avg_multi_size_grouponly": 2.6871,
+    "n_multi_groups_grouponly": 1.4885,
+    "n_with_group": 1560,
+    "n_total": 2000,
+    "max_group_size_int": 9,
+    "max_n_multi_groups": 4
+   },
+   "30": {
+    "frac_merged_mean": 0.3662,
+    "avg_multi_size_mean": 3.214,
+    "n_multi_groups_mean": 1.9985,
+    "frac_merged_grouponly": 0.3833,
+    "avg_multi_size_grouponly": 3.3636,
+    "n_multi_groups_grouponly": 2.0916,
+    "n_with_group": 1911,
+    "n_total": 2000,
+    "max_group_size_int": 15,
+    "max_n_multi_groups": 6
+   },
+   "50": {
+    "frac_merged_mean": 0.5075,
+    "avg_multi_size_mean": 5.0907,
+    "n_multi_groups_mean": 3.2925,
+    "frac_merged_grouponly": 0.5075,
+    "avg_multi_size_grouponly": 5.0907,
+    "n_multi_groups_grouponly": 3.2925,
+    "n_with_group": 2000,
+    "n_total": 2000,
+    "max_group_size_int": 28,
+    "max_n_multi_groups": 8
+   }
+  },
+  "enc0.45": {
+   "3": {
+    "frac_merged_mean": 0.005,
+    "avg_multi_size_mean": 0.0125,
+    "n_multi_groups_mean": 0.006,
+    "frac_merged_grouponly": 0.8333,
+    "avg_multi_size_grouponly": 2.0833,
+    "n_multi_groups_grouponly": 1.0,
+    "n_with_group": 12,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 1
+   },
+   "5": {
+    "frac_merged_mean": 0.0205,
+    "avg_multi_size_mean": 0.0655,
+    "n_multi_groups_mean": 0.0325,
+    "frac_merged_grouponly": 0.6313,
+    "avg_multi_size_grouponly": 2.0154,
+    "n_multi_groups_grouponly": 1.0,
+    "n_with_group": 65,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 1
+   },
+   "10": {
+    "frac_merged_mean": 0.0494,
+    "avg_multi_size_mean": 0.2752,
+    "n_multi_groups_mean": 0.1375,
+    "frac_merged_grouponly": 0.3744,
+    "avg_multi_size_grouponly": 2.0852,
+    "n_multi_groups_grouponly": 1.0417,
+    "n_with_group": 264,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 3
+   },
+   "20": {
+    "frac_merged_mean": 0.1088,
+    "avg_multi_size_mean": 1.0133,
+    "n_multi_groups_mean": 0.5655,
+    "frac_merged_grouponly": 0.2343,
+    "avg_multi_size_grouponly": 2.1816,
+    "n_multi_groups_grouponly": 1.2174,
+    "n_with_group": 929,
+    "n_total": 2000,
+    "max_group_size_int": 6,
+    "max_n_multi_groups": 4
+   },
+   "30": {
+    "frac_merged_mean": 0.1648,
+    "avg_multi_size_mean": 1.715,
+    "n_multi_groups_mean": 1.221,
+    "frac_merged_grouponly": 0.2202,
+    "avg_multi_size_grouponly": 2.2912,
+    "n_multi_groups_grouponly": 1.6313,
+    "n_with_group": 1497,
+    "n_total": 2000,
+    "max_group_size_int": 7,
+    "max_n_multi_groups": 6
+   },
+   "50": {
+    "frac_merged_mean": 0.2501,
+    "avg_multi_size_mean": 2.5335,
+    "n_multi_groups_mean": 2.7335,
+    "frac_merged_grouponly": 0.2565,
+    "avg_multi_size_grouponly": 2.5984,
+    "n_multi_groups_grouponly": 2.8036,
+    "n_with_group": 1950,
+    "n_total": 2000,
+    "max_group_size_int": 14,
+    "max_n_multi_groups": 9
+   }
+  },
+  "enc0.5": {
+   "3": {
+    "frac_merged_mean": 0.0022,
+    "avg_multi_size_mean": 0.0055,
+    "n_multi_groups_mean": 0.0025,
+    "frac_merged_grouponly": 0.8667,
+    "avg_multi_size_grouponly": 2.2,
+    "n_multi_groups_grouponly": 1.0,
+    "n_with_group": 5,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 1
+   },
+   "5": {
+    "frac_merged_mean": 0.0077,
+    "avg_multi_size_mean": 0.024,
+    "n_multi_groups_mean": 0.012,
+    "frac_merged_grouponly": 0.6431,
+    "avg_multi_size_grouponly": 2.0,
+    "n_multi_groups_grouponly": 1.0,
+    "n_with_group": 24,
+    "n_total": 2000,
+    "max_group_size_int": 2,
+    "max_n_multi_groups": 1
+   },
+   "10": {
+    "frac_merged_mean": 0.0229,
+    "avg_multi_size_mean": 0.1295,
+    "n_multi_groups_mean": 0.064,
+    "frac_merged_grouponly": 0.363,
+    "avg_multi_size_grouponly": 2.0556,
+    "n_multi_groups_grouponly": 1.0159,
+    "n_with_group": 126,
+    "n_total": 2000,
+    "max_group_size_int": 3,
+    "max_n_multi_groups": 2
+   },
+   "20": {
+    "frac_merged_mean": 0.0505,
+    "avg_multi_size_mean": 0.5152,
+    "n_multi_groups_mean": 0.2735,
+    "frac_merged_grouponly": 0.2029,
+    "avg_multi_size_grouponly": 2.0693,
+    "n_multi_groups_grouponly": 1.0984,
+    "n_with_group": 498,
+    "n_total": 2000,
+    "max_group_size_int": 5,
+    "max_n_multi_groups": 3
+   },
+   "30": {
+    "frac_merged_mean": 0.076,
+    "avg_multi_size_mean": 1.0004,
+    "n_multi_groups_mean": 0.614,
+    "frac_merged_grouponly": 0.1595,
+    "avg_multi_size_grouponly": 2.0994,
+    "n_multi_groups_grouponly": 1.2886,
+    "n_with_group": 953,
+    "n_total": 2000,
+    "max_group_size_int": 5,
+    "max_n_multi_groups": 4
+   },
+   "50": {
+    "frac_merged_mean": 0.1176,
+    "avg_multi_size_mean": 1.7855,
+    "n_multi_groups_mean": 1.4865,
+    "frac_merged_grouponly": 0.1446,
+    "avg_multi_size_grouponly": 2.1962,
+    "n_multi_groups_grouponly": 1.8284,
+    "n_with_group": 1626,
+    "n_total": 2000,
+    "max_group_size_int": 9,
+    "max_n_multi_groups": 5
+   }
+  }
+ }
+}

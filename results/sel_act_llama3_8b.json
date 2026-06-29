@@ -1,0 +1,83 @@
+{
+ "model": "llama3_8b",
+ "tokenizer": "/leonardo_scratch/large/userexternal/jbi00000/hf_cache/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/snapshots/d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+ "mode": "top1_by_activation",
+ "n_dataset_tokens": 33806,
+ "n_distinct_dataset": 4378,
+ "n_channels": 458752,
+ "n_skipped_den0": 4796,
+ "definition": "per-channel top-1 激活 token (激活值最大, neuron_analysis rank-1): sel = full_stats[ch][form] / dataset_total[form]; clamp<=1",
+ "noise_diag": {
+  "n_num1": 336077,
+  "frac_num1": 0.7403,
+  "mean_num_ge2": 0.0802,
+  "n_num_ge2": 117879,
+  "note": "frac_num1 高 = top-1激活token 多为 one-off 稀有词, mean_all 被其 sel=1/小den 抬高; mean_num_ge2 为剔除 one-off 后的去噪均值"
+ },
+ "cross_module": {
+  "mean_all": 0.2285,
+  "max_all": 1.0,
+  "best_module": "V",
+  "best_module_mean": 0.2552,
+  "per_module_mean": {
+   "K": 0.2365,
+   "O": 0.1946,
+   "Q": 0.2031,
+   "V": 0.2552,
+   "layer_output": 0.2533
+  },
+  "per_module_max": {
+   "K": 1.0,
+   "O": 1.0,
+   "Q": 1.0,
+   "V": 1.0,
+   "layer_output": 1.0
+  },
+  "per_module_argmax": {
+   "K": [
+    1.0,
+    "Jul",
+    1,
+    1
+   ],
+   "O": [
+    1.0,
+    "Kaz",
+    1,
+    1
+   ],
+   "Q": [
+    1.0,
+    "(input",
+    1,
+    1
+   ],
+   "V": [
+    1.0,
+    "DP",
+    2,
+    2
+   ],
+   "layer_output": [
+    1.0,
+    "Spark",
+    1,
+    1
+   ]
+  }
+ },
+ "strongest_channel": {
+  "sel": 1.0,
+  "module": "K",
+  "token": "Jul",
+  "num": 1,
+  "den": 1
+ },
+ "strongest_locked": {
+  "num": 12,
+  "module": "V",
+  "token": "mar",
+  "den": 9,
+  "note": "sel=1.0 且 num 最大: top-1激活 token 是高频词且 channel 每次都锁定它 = 真专一证据"
+ }
+}

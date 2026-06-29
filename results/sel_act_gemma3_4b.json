@@ -1,0 +1,83 @@
+{
+ "model": "gemma3_4b",
+ "tokenizer": "/leonardo_scratch/large/userexternal/jbi00000/MM_Safety/MMM-Safety-Benchmark/MLLMs/Gemma-3/gemma-3-4b-it",
+ "mode": "top1_by_activation",
+ "n_dataset_tokens": 34202,
+ "n_distinct_dataset": 3620,
+ "n_channels": 313344,
+ "n_skipped_den0": 0,
+ "definition": "per-channel top-1 激活 token (激活值最大, neuron_analysis rank-1): sel = full_stats[ch][form] / dataset_total[form]; clamp<=1",
+ "noise_diag": {
+  "n_num1": 225342,
+  "frac_num1": 0.7192,
+  "mean_num_ge2": 0.0752,
+  "n_num_ge2": 88002,
+  "note": "frac_num1 高 = top-1激活token 多为 one-off 稀有词, mean_all 被其 sel=1/小den 抬高; mean_num_ge2 为剔除 one-off 后的去噪均值"
+ },
+ "cross_module": {
+  "mean_all": 0.1703,
+  "max_all": 1.0,
+  "best_module": "layer_output",
+  "best_module_mean": 0.2002,
+  "per_module_mean": {
+   "K": 0.1714,
+   "O": 0.1523,
+   "Q": 0.155,
+   "V": 0.1724,
+   "layer_output": 0.2002
+  },
+  "per_module_max": {
+   "K": 1.0,
+   "O": 1.0,
+   "Q": 1.0,
+   "V": 1.0,
+   "layer_output": 1.0
+  },
+  "per_module_argmax": {
+   "K": [
+    1.0,
+    "emphasizes",
+    1,
+    1
+   ],
+   "O": [
+    1.0,
+    "breaking",
+    1,
+    1
+   ],
+   "Q": [
+    1.0,
+    "earnest",
+    1,
+    1
+   ],
+   "V": [
+    1.0,
+    "recognition",
+    1,
+    1
+   ],
+   "layer_output": [
+    1.0,
+    "super",
+    1,
+    1
+   ]
+  }
+ },
+ "strongest_channel": {
+  "sel": 1.0,
+  "module": "K",
+  "token": "emphasizes",
+  "num": 1,
+  "den": 1
+ },
+ "strongest_locked": {
+  "num": 7,
+  "module": "O",
+  "token": "sea",
+  "den": 5,
+  "note": "sel=1.0 且 num 最大: top-1激活 token 是高频词且 channel 每次都锁定它 = 真专一证据"
+ }
+}
